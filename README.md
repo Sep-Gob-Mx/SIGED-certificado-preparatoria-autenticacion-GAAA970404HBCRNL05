@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GAAA970404HBCRNL05
+GAAA970404HBCRNL05
